@@ -380,7 +380,7 @@ export function DocumentManager({
 
       {/* Document List */}
       {documents.length > 0 && (
-        <Card className="flex-1 flex flex-col overflow-hidden">
+        <Card className="flex-1 flex flex-col">
           <CardHeader className="flex-shrink-0 pb-3">
             <div className="flex items-center justify-between">
               <CardTitle className="flex items-center gap-2">
